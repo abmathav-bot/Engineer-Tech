@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Button } from './Text'
+import { Button, PULSE_URL, BOVEST_URL } from './Text'
 import ThemeToggle from './ThemeToggle'
 import { goToHashSection } from '../lib/useHashNavFix'
 
 const links = [
   ['About', '#about'],
   ['Services', '#services'],
-  ['Pulse', '#pulse'],
-  ['Bovest', '#bovest'],
+  ['Pulse', PULSE_URL],
+  ['Bovest', BOVEST_URL],
   ['Approach', '#approach'],
   ['Education', '/education'],
   ['Contact Us', '/contact-us'],
@@ -62,12 +62,21 @@ export default function Nav({ subPage = false }) {
         </a>
 
         <nav className="hidden gap-8 text-[13px] font-medium md:flex" aria-label="Primary">
-          {links.map(([l, h]) => (
-            <a key={l} href={subPage && h.startsWith('#') ? `/${h}` : h} onClick={handleHashClick(h)} className="group relative py-1">
-              {l}
-              <span className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-0 bg-ink transition-transform duration-500 ease-out-expo group-hover:scale-x-100" />
-            </a>
-          ))}
+          {links.map(([l, h]) => {
+            const isExternal = h.startsWith('http')
+            return (
+              <a
+                key={l}
+                href={subPage && h.startsWith('#') ? `/${h}` : h}
+                onClick={handleHashClick(h)}
+                {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                className="group relative py-1"
+              >
+                {l}
+                <span className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-0 bg-ink transition-transform duration-500 ease-out-expo group-hover:scale-x-100" />
+              </a>
+            )
+          })}
         </nav>
 
         <div className="flex items-center justify-self-end gap-3">
@@ -95,16 +104,20 @@ export default function Nav({ subPage = false }) {
             aria-label="Mobile"
           >
             <div className="flex flex-col gap-1 px-5 py-4">
-              {links.map(([l, h]) => (
-                <a
-                  key={l}
-                  href={subPage && h.startsWith('#') ? `/${h}` : h}
-                  onClick={(e) => { handleHashClick(h)(e); setOpen(false) }}
-                  className="py-2 font-sans text-lg font-medium"
-                >
-                  {l}
-                </a>
-              ))}
+              {links.map(([l, h]) => {
+                const isExternal = h.startsWith('http')
+                return (
+                  <a
+                    key={l}
+                    href={subPage && h.startsWith('#') ? `/${h}` : h}
+                    onClick={(e) => { handleHashClick(h)(e); setOpen(false) }}
+                    {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    className="py-2 font-sans text-lg font-medium"
+                  >
+                    {l}
+                  </a>
+                )
+              })}
               <div className="pt-3"><Button href={subPage ? '/#contact' : '#contact'}>Get Started</Button></div>
             </div>
           </motion.nav>
