@@ -10,6 +10,7 @@ const links = [
   ['Pulse', '#pulse'],
   ['Bovest', '#bovest'],
   ['Approach', '#approach'],
+  ['Education', '/education'],
   ['Contact Us', '/contact-us'],
   ['Privacy Policy', '/privacy-policy'],
 ]

@@ -8,6 +8,7 @@ import { Marquee } from './components/Motion'
 import LazyMount from './components/LazyMount'
 import PrivacyPolicy from './components/PrivacyPolicy'
 import ContactUs from './components/ContactUs'
+import Education from './components/Education'
 import useHashNavFix from './lib/useHashNavFix'
 
 const Services = lazy(() => import('./components/Services'))
@@ -34,6 +35,16 @@ export default function App() {
       <>
         <Nav subPage />
         <ContactUs />
+        <Footer subPage />
+      </>
+    )
+  }
+
+  if (path === '/education') {
+    return (
+      <>
+        <Nav subPage />
+        <Education />
         <Footer subPage />
       </>
     )
