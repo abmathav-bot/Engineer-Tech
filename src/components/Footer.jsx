@@ -2,14 +2,16 @@ import { motion } from 'framer-motion'
 import { Button, Fade } from './Text'
 import { Chars } from './Motion'
 
-const EMAIL = 'Engineertecher@gmail.com'
 const PHONE_DISPLAY = '+91 63833 14975'
 const PHONE_TEL = '+916383314975'
 const WHATSAPP = 'https://wa.me/916383314975'
 const MAPS = 'https://share.google/LOQ9ZRIlwLWk3OG3t'
 
 const contacts = [
-  { label: 'Email', value: EMAIL, href: `mailto:${EMAIL}` },
+  { label: 'Services', value: 'contact@engineertech.online', href: 'mailto:contact@engineertech.online' },
+  { label: 'Career', value: 'carrier@engineertech.online', href: 'mailto:carrier@engineertech.online' },
+  { label: 'Education', value: 'education@engineertech.online', href: 'mailto:education@engineertech.online' },
+  { label: 'Collaborations', value: 'er@engineertech.online', href: 'mailto:er@engineertech.online' },
   { label: 'Phone', value: PHONE_DISPLAY, href: `tel:${PHONE_TEL}` },
   { label: 'WhatsApp', value: PHONE_DISPLAY, href: WHATSAPP },
   { label: 'Location', value: 'Open in Google Maps', href: MAPS },
@@ -32,7 +34,7 @@ export function Cta() {
             whileInView="show"
             viewport={{ once: true, amount: 0.3 }}
             transition={{ staggerChildren: 0.12, delayChildren: 0.2 }}
-            className="mx-auto mt-12 grid max-w-[1080px] gap-4 sm:grid-cols-2 lg:grid-cols-4"
+            className="mx-auto mt-12 grid max-w-[1400px] gap-4 sm:grid-cols-2 lg:grid-cols-4"
           >
               {contacts.map((c) => (
                 <motion.li
@@ -47,7 +49,7 @@ export function Cta() {
                     className="group block rounded-2xl border border-ink/10 bg-paper/70 px-5 py-4 text-left transition-colors hover:bg-paper"
                   >
                     <span className="block font-mono text-[11px] uppercase tracking-[0.14em] text-olive">{c.label}</span>
-                    <span className="mt-1 block whitespace-nowrap text-[14px] font-medium text-ink group-hover:text-olive">{c.value} <span aria-hidden>↗</span></span>
+                    <span className="mt-1 block break-all text-[13px] font-medium text-ink group-hover:text-olive">{c.value} <span aria-hidden>↗</span></span>
                   </a>
                 </motion.li>
               ))}

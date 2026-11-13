@@ -1,14 +1,20 @@
 import { useState } from 'react'
 import { Fade, Tag } from './Text'
 
-const EMAIL = 'Engineertecher@gmail.com'
 const PHONE_DISPLAY = '+91 63833 14975'
 const PHONE_TEL = '+916383314975'
 const WHATSAPP = 'https://wa.me/916383314975'
 const MAPS = 'https://share.google/LOQ9ZRIlwLWk3OG3t'
 
+const emails = [
+  { label: 'Services Enquiry', addr: 'contact@engineertech.online' },
+  { label: 'Career · Internship / Job', addr: 'carrier@engineertech.online' },
+  { label: 'Education · Robotics, Embedded & IoT', addr: 'education@engineertech.online' },
+  { label: 'Collaborations & Others', addr: 'er@engineertech.online' },
+]
+
 const details = [
-  { label: 'Email', value: EMAIL, href: `mailto:${EMAIL}` },
+  ...emails.map((e) => ({ label: e.label, value: e.addr, href: `mailto:${e.addr}` })),
   { label: 'Phone', value: PHONE_DISPLAY, href: `tel:${PHONE_TEL}` },
   { label: 'WhatsApp', value: PHONE_DISPLAY, href: WHATSAPP },
   { label: 'Location', value: 'Rajapalayam, Virudhunagar, Tamil Nadu', href: MAPS },
@@ -54,7 +60,7 @@ export default function ContactUs() {
       'Message:',
       form.message,
     ].join('\n')
-    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(`New enquiry from ${form.name || 'website'}`)}&body=${encodeURIComponent(body)}`
+    window.location.href = `mailto:contact@engineertech.online?subject=${encodeURIComponent(`New enquiry from ${form.name || 'website'}`)}&body=${encodeURIComponent(body)}`
   }
 
   const handleSubmit = async (e) => {

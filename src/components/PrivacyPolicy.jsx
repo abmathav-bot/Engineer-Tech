@@ -64,7 +64,13 @@ export default function PrivacyPolicy() {
 
           <Section title="Contact Us">
             <p>If you have any questions about this Privacy Policy, how we handle your data, or requests regarding licensing and our intellectual property, please contact us at:</p>
-            <p><a className="text-olive underline underline-offset-4" href="mailto:engineertecher@gmail.com">Email: engineertecher@gmail.com</a><br /><a className="text-olive underline underline-offset-4" href="tel:+916383314975">Phone: +91 6383314975</a></p>
+            <ul className="mt-3 space-y-2 text-[15px]">
+              <li><a className="text-olive underline underline-offset-4" href="mailto:contact@engineertech.online">contact@engineertech.online</a> — Services Enquiry</li>
+              <li><a className="text-olive underline underline-offset-4" href="mailto:carrier@engineertech.online">carrier@engineertech.online</a> — Internship / Job</li>
+              <li><a className="text-olive underline underline-offset-4" href="mailto:education@engineertech.online">education@engineertech.online</a> — Robotics, Embedded &amp; IoT Workshops</li>
+              <li><a className="text-olive underline underline-offset-4" href="mailto:er@engineertech.online">er@engineertech.online</a> — Collaborations &amp; Others</li>
+            </ul>
+            <p className="mt-3"><a className="text-olive underline underline-offset-4" href="tel:+916383314975">Phone: +91 6383314975</a></p>
           </Section>
         </div>
       </article>
