@@ -1,4 +1,4 @@
-import { Suspense, lazy } from 'react'
+import { Suspense, lazy, useState } from 'react'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -9,6 +9,7 @@ import LazyMount from './components/LazyMount'
 import PrivacyPolicy from './components/PrivacyPolicy'
 import ContactUs from './components/ContactUs'
 import Education from './components/Education'
+import IntroSplash from './components/IntroSplash'
 import useHashNavFix from './lib/useHashNavFix'
 
 const Services = lazy(() => import('./components/Services'))
@@ -18,6 +19,7 @@ const Approach = lazy(() => import('./components/Approach'))
 
 export default function App() {
   const path = window.location.pathname
+  const [introDone, setIntroDone] = useState(false)
   useHashNavFix()
 
   if (path === '/privacy-policy') {
@@ -52,6 +54,7 @@ export default function App() {
 
   return (
     <>
+      <IntroSplash onDone={() => setIntroDone(true)} />
       <PartDefs />
       <Nav />
       <main>
