@@ -6,7 +6,7 @@ const ROUTE_META = {
   '/': {
     title: 'Engineer Tech | Embedded IoT Systems and Software Solutions',
     description:
-      'Engineer Tech is an engineer-led embedded IoT, hardware/PCB, and software company in Rajapalayam building web & mobile apps, Pulse, Bovest, Q-caller, and Robotics & IoT workshops.',
+      'Engineer Tech is an engineer-led embedded IoT, hardware/PCB, and software company in Rajapalayam building web & mobile apps, Pulse, Bovest, and Robotics & IoT workshops.',
     canonical: `${BASE_URL}/`,
   },
   '/education': {
@@ -18,7 +18,7 @@ const ROUTE_META = {
   '/contact-us': {
     title: 'Contact Us | Engineer Tech — Rajapalayam, Tamil Nadu',
     description:
-      'Get in touch with Engineer Tech for web & mobile app development, custom PCB/hardware, Pulse, Bovest, Q-caller, Robotics & IoT workshops, careers, or collaborations.',
+      'Get in touch with Engineer Tech for web & mobile app development, custom PCB/hardware, Pulse, Bovest, Robotics & IoT workshops, careers, or collaborations.',
     canonical: `${BASE_URL}/contact-us`,
   },
   '/privacy-policy': {

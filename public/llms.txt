@@ -8,7 +8,6 @@
 - **Proprietary Products**:
   - [Pulse](https://managementsystem-fkx0.onrender.com): Operations and management system.
   - [Bovest](https://bovest-website.onrender.com): Proprietary platform by Engineer Tech.
-  - **Q-caller System**: Dedicated queue-calling hardware/software device for hospitals and clinics.
 
 ## Education & Workshops
 - [Learning Programmes](https://www.engineertech.online/education):

@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
 import { Fade, Tag, Words } from './Text'
 import { HardwareArt, SoftwareArt } from './ServiceArt'
-import ComingSoon from './ComingSoon'
 
 function Card({ art, bg, tag, title, body, chips, delay = 0 }) {
   return (
@@ -55,7 +54,6 @@ export default function Services() {
         <div id="innovations" className="mt-20 scroll-mt-24 md:mt-28">
           <Tag className="mb-5">Our Innovations</Tag>
           <h2 className="headline max-w-[18ch] text-[clamp(2.4rem,5vw,4.2rem)]">Our Innovations and Products</h2>
-          <ComingSoon />
         </div>
       </div>
     </section>

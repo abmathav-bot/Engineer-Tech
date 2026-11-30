@@ -26,7 +26,6 @@ const serviceOptions = [
   'Hardware / Custom PCB Design',
   'Pulse',
   'Bovest',
-  'Q-caller System',
   'Other',
 ]
 
