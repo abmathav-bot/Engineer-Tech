@@ -1,0 +1,30 @@
+# Engineer Tech
+
+> Engineer-led embedded IoT systems, custom hardware/PCB, and software solutions startup based in Rajapalayam, Virudhunagar, Tamil Nadu, India.
+
+## Core Offerings
+- **Software Engineering**: Custom web applications, mobile apps, and design systems tailored to operational workflows.
+- **Hardware & Embedded Systems**: Custom PCB design, electronic boards, firmware development, and rapid hardware prototyping.
+- **Proprietary Products**:
+  - [Pulse](https://managementsystem-fkx0.onrender.com): Operations and management system.
+  - [Bovest](https://bovest-website.onrender.com): Proprietary platform by Engineer Tech.
+  - **Q-caller System**: Dedicated queue-calling hardware/software device for hospitals and clinics.
+
+## Education & Workshops
+- [Learning Programmes](https://www.engineertech.online/education):
+  - **Robotics Class (School Students, Grades 6–12)**: Hands-on robotics, sensors, actuators, and foundational engineering logic.
+  - **Embedded Systems & IoT Workshop (College Students, UG/PG)**: Practical microcontroller programming, IoT connectivity, PCB concepts, and real-world system building.
+
+## Pages
+- [Home](https://www.engineertech.online/)
+- [Education](https://www.engineertech.online/education)
+- [Contact Us](https://www.engineertech.online/contact-us)
+- [Privacy Policy](https://www.engineertech.online/privacy-policy)
+
+## Contact
+- **Services Enquiry**: contact@engineertech.online
+- **Internships & Jobs**: carrier@engineertech.online
+- **Robotics, Embedded & IoT Workshops**: education@engineertech.online
+- **Collaborations & Others**: er@engineertech.online
+- **Phone / WhatsApp**: +91 63833 14975
+- **Location**: Rajapalayam, Virudhunagar, Tamil Nadu, India

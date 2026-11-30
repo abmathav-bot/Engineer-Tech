@@ -11,6 +11,7 @@ import ContactUs from './components/ContactUs'
 import Education from './components/Education'
 import IntroSplash from './components/IntroSplash'
 import useHashNavFix from './lib/useHashNavFix'
+import usePageSeo from './lib/usePageSeo'
 
 const Services = lazy(() => import('./components/Services'))
 const Pulse = lazy(() => import('./components/Pulse'))
@@ -21,6 +22,7 @@ export default function App() {
   const path = window.location.pathname
   const [introDone, setIntroDone] = useState(false)
   useHashNavFix()
+  usePageSeo(path)
 
   if (path === '/privacy-policy') {
     return (

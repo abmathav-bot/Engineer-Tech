@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Button, Fade } from './Text'
+import { Button, Fade, PULSE_URL, BOVEST_URL } from './Text'
 import { Chars } from './Motion'
 
 const PHONE_DISPLAY = '+91 63833 14975'
@@ -73,9 +73,28 @@ export function Footer({ subPage = false }) {
             Engineer Tech
           </a>
           <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-[13px] font-medium sm:justify-start sm:gap-6" aria-label="Footer">
-            {['About', 'Services', 'Pulse', 'Bovest', 'Approach', 'Contact Us', 'Privacy Policy'].map((l) => (
-              <a key={l} href={l === 'Privacy Policy' ? '/privacy-policy' : l === 'Contact Us' ? '/contact-us' : `${subPage ? '/' : ''}#${l.toLowerCase()}`} className="hover:text-olive">{l}</a>
-            ))}
+            {[
+              ['About', `${subPage ? '/' : ''}#about`],
+              ['Services', `${subPage ? '/' : ''}#services`],
+              ['Pulse', PULSE_URL],
+              ['Bovest', BOVEST_URL],
+              ['Approach', `${subPage ? '/' : ''}#approach`],
+              ['Education', '/education'],
+              ['Contact Us', '/contact-us'],
+              ['Privacy Policy', '/privacy-policy'],
+            ].map(([label, href]) => {
+              const external = href.startsWith('http')
+              return (
+                <a
+                  key={label}
+                  href={href}
+                  {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                  className="hover:text-olive"
+                >
+                  {label}
+                </a>
+              )
+            })}
           </nav>
         </div>
         <div className="flex flex-col items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-ink3 sm:flex-row sm:gap-8">
